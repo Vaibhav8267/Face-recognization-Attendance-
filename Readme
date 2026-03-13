@@ -1,0 +1,26 @@
+Face Recognition Attendance System
+
+Technologies Used
+- Python
+- OpenCV
+- face_recognition
+- NumPy
+- Pandas
+
+Features
+- Face detection
+- Face recognition
+- Automatic attendance
+- CSV attendance record
+- Multiple student support
+
+Steps to Run
+
+1. Capture student faces
+python src/capture_faces.py
+
+2. Train the model
+python src/train_model.py
+
+3. Start attendance
+python src/recognize_faces.py
